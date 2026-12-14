@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-12 08:31:12",
+  "last_updated": "2026-12-15 01:34:27",
   "timezone": "IST",
   "total_stocks": 559,
-  "total_records": 70605,
+  "total_records": 69607,
   "date_range": {
-    "start": "2026-05-26",
+    "start": "2026-05-28",
     "end": "2026-12-11"
   },
   "fetch_mode": "incremental"
